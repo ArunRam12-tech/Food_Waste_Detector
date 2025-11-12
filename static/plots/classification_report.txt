@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+    No Waste       0.91      0.97      0.94     77009
+       Waste       0.73      0.47      0.57     14301
+
+    accuracy                           0.89     91310
+   macro avg       0.82      0.72      0.75     91310
+weighted avg       0.88      0.89      0.88     91310
